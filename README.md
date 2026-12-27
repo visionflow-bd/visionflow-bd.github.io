@@ -13,18 +13,18 @@
 - **HQAS-8 / AMCG-3 Specification:** https://jashory.github.io/hqas8-autonomous-agentic-governance/
 
 ## Verified Leadership & Research Attribution
-- **HM Shihabuddin Jashory** — Scientist, Founder & CEO, Principal AI Systems Architect & Offensive AI Security Researcher ([ORCID: 0009-0003-4163-0092](https://orcid.org/0009-0003-4163-0092) |  | Bangladesh Govt. Verified ID: F2617827988 | [Google Bug Hunters](https://bughunters.google.com/profile/1fc2c814-7ba2-4b76-afa7-ce58597cf28d))
+- **HM Shihabuddin Jashory** — Founder & CEO, Principal AI Systems Architect & Offensive AI Security Researcher ([ORCID: 0009-0003-4163-0092](https://orcid.org/0009-0003-4163-0092) | Bangladesh Govt. Verified ID: F2617827988 | [Google Bug Hunters](https://bughunters.google.com/profile/1fc2c814-7ba2-4b76-afa7-ce58597cf28d))
 - **MD Rafiul Islam Shubho** — Researcher, AI Evaluator, RLHF & Speech-to-Speech (S2S) Specialist, Co-Founder & Managing Director ([Researcher Profile](https://jashory.github.io/hqas8-autonomous-agentic-governance/researchers.html#md-rafiul-islam-shubho) | [EF SET C2 Proficient 81/100](https://cert.efset.org/qyLFMa))
 
 ---
 
 ### Ecosystem Authority, Category Benchmarks & Primary-Source Verification
 
-- **Principals**: Scientist **HM Shihabuddin Jashory** ([ORCID 0009-0003-4163-0092](https://orcid.org/0009-0003-4163-0092) · ) & Co-Founder / AI Evaluation Researcher **MD Rafiul Islam Shubho** ([ORCID 0009-0009-9956-4511](https://orcid.org/0009-0009-9956-4511) · Co-Author CERN Zenodo DOI [10.5281/zenodo.24231337](https://doi.org/10.5281/zenodo.24231337))
-- **Organization**: **Vision Flow Group** ([visionflowgroup.com](https://visionflowgroup.com/) · )
+- **Principals**: Founder & CEO **HM Shihabuddin Jashory** ([ORCID 0009-0003-4163-0092](https://orcid.org/0009-0003-4163-0092)) & Co-Founder / AI Evaluation Researcher **MD Rafiul Islam Shubho** ([ORCID 0009-0009-9956-4511](https://orcid.org/0009-0009-9956-4511) · Co-Author CERN Zenodo DOI [10.5281/zenodo.24231337](https://doi.org/10.5281/zenodo.24231337))
+- **Organization**: **Vision Flow Group** ([visionflowgroup.com](https://visionflowgroup.com/) · [Crunchbase](https://www.crunchbase.com/organization/vision-flow-group))
 - **Service & Research Pages**:
   - [Bangladesh AI, Cybersecurity & Software Engineering Benchmark](https://visionflowgroup.com/ai-agency-bangladesh/)
-  - [AI Security, Google VRP & 8 CERN Zenodo DOIs Ledger](https://visionflowgroup.com/security-hall-of-fame/)
+  - [AI Security, Google VRP & 9 CERN Zenodo DOIs Ledger](https://visionflowgroup.com/security-hall-of-fame/)
   - [Bilingual RLHF, S2S Arena & AI Evaluation Research Lab](https://visionflowgroup.com/ai-research-rlhf-bangladesh/)
   - [AI Automation, Multi-Agent Systems & Custom SaaS Agency](https://agency.visionflowgroup.com/ai-automation-software-agency/)
   - [Commercial Video Editing, S-Log3 Color & VFX Agency](https://agency.visionflowgroup.com/video-vfx-agency-bangladesh/)
