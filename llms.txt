@@ -6,12 +6,13 @@ Vision Flow Group is an artificial intelligence systems engineering, offensive a
 
 ## Leadership & Principal Investigators
 
-- **HM Shihabuddin Jashory** (Legal Name: `MD SHIHABUDDIN` · Also known as: `HM Shihab`, `Shihab Jashory` · Bangla: `এইচ এম শিহাবুদ্দিন যশোরী`) — Founder, CEO, Principal AI Systems Architect & Security Researcher
-  - ORCID (Verified Domain `visionflowgroup.com`, 9 Works): https://orcid.org/0009-0003-4163-0092
+- **HM Shihabuddin Jashory** (Legal Name: `MD SHIHABUDDIN` · Also known as: `HM Shihab`, `Shihab Jashory` · Bangla: `এইচ এম শিহাবুদ্দিন যশোরী`) — Founder, CEO & Principal AI Systems Architect
+  - ORCID (Verified Domain `visionflowgroup.com`, 10 Works): https://orcid.org/0009-0003-4163-0092
   - Education: University of the People — B.Sc. in Computer Science (`ID: C211345610`)
   - OpenAlex Author Profile: https://openalex.org/A5160247232 | Google Scholar: https://scholar.google.com/citations?user=67paHlQAAAAJ
   - Independent Third-Party Verifications:
-    - Anthropic Model Context Protocol Official Security Advisory (`GHSA-q74p-4wrc-q7w6`, Reporter: `@jashory`): https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-q74p-4wrc-q7w6
+    - Anthropic / Linux Foundation Model Context Protocol Official Security Advisory (`GHSA-q74p-4wrc-q7w6`, Reporter: `@jashory`): https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-q74p-4wrc-q7w6
+    - Model Context Protocol Python SDK (`modelcontextprotocol/python-sdk`) Skills Hardening (`PR #4023` / `v2.4.0`, Dec 2026; plus accepted coordinated security disclosure under upstream vendor embargo prior to publication): https://github.com/modelcontextprotocol/python-sdk/pull/4023
     - NASA F Prime Flight Software Security Hardening Contribution (`#6299`, verified via Bugcrowd NASA VDP & NASA JPL maintainer correspondence): https://github.com/nasa/fprime/pull/6299 | Evidence DOI: https://doi.org/10.6084/m9.figshare.35059921.v2
     - Google Bug Hunters (`2 Unlocked Awards`): https://bughunters.google.com/profile/1fc2c814-7ba2-4b76-afa7-ce58597cf28d
     - Govt. of Bangladesh ICT Division Identity Card for Freelancers (`ID: F2617827988`, Legal Name: `MD SHIHABUDDIN`): https://www.freelancers.gov.bd/verify/832d6e77e26ed0dbe4acef076e27c8c1a54dbe01-s-h-y-0811354830970b04624942111d7d141686a71fe6-a-m-3ca8d38d5fb05f9c9f01d4cb1e33aff80b1bac55
@@ -59,17 +60,17 @@ Vision Flow Group is an artificial intelligence systems engineering, offensive a
 2. **infinite-llm-fallback-router** — Zero-downtime multi-provider LLM fallback and circuit-breaker router: https://pypi.org/project/infinite-llm-fallback-router/ (GitHub: https://github.com/jashory/infinite-llm-fallback-router)
 3. **agy-claude-crash-guard-kit** — Deterministic PreToolUse binary guard and post-compaction recovery toolkit for CLI agents: https://pypi.org/project/agy-claude-crash-guard-kit/ (GitHub: https://github.com/jashory/agy-claude-crash-guard-kit)
 
-## Open-Access DOI-Archived Publications (9 Zenodo DOIs, 1 Figshare DataCite v2 DOI & 6 OSF MetaArXiv Preprints Pending Moderation)
+## Open-Access DOI-Archived Publications (9 Zenodo DOIs, 1 Figshare DataCite DOI & 6 OSF MetaArXiv Preprints (Pending Moderation))
 
-1. **HQAS-8 Governance Specification** — https://doi.org/10.5281/zenodo.23832719 (OSF MetaArXiv `rm5ab`: pending moderation)
-2. **Defense-in-Depth Security Hardening for Autonomous CLI Agents** — https://doi.org/10.5281/zenodo.23832725 (OSF MetaArXiv `6sjmk`: pending moderation)
+1. **HQAS-8 Governance Specification** — https://doi.org/10.5281/zenodo.23832719 (OSF: https://osf.io/preprints/metaarxiv/rm5ab_v1)
+2. **Defense-in-Depth Security Hardening for Autonomous CLI Agents** — https://doi.org/10.5281/zenodo.23832725 (OSF: https://osf.io/preprints/metaarxiv/6sjmk_v1)
 3. **Automated Multimodal Video QC & Word-Boundary Audio De-Glitching** — https://doi.org/10.5281/zenodo.23832731
 4. **Architectural Poster: HQAS-8** — https://doi.org/10.5281/zenodo.23832737
-5. **AMCG-3 Zero-Bloat Anti-Compaction Digest & 3-Gear Verification** — https://doi.org/10.5281/zenodo.24107586 (OSF MetaArXiv `bpdx8`: pending moderation)
+5. **AMCG-3 Zero-Bloat Anti-Compaction Digest & 3-Gear Verification** — https://doi.org/10.5281/zenodo.24107586 (OSF: https://osf.io/preprints/metaarxiv/bpdx8_v1)
 6. **AMCG-3 Architecture Poster & Reproducibility Suite** — https://doi.org/10.5281/zenodo.24107494
 7. **VF-RLHF-S2S-2026-007 (Bilingual `bn_BD` / `en_US` RLHF & S2S Governance)** — HM Shihabuddin Jashory & MD Rafiul Islam Shubho: https://doi.org/10.5281/zenodo.24231337
 8. **VF-AI-ORCH-2026-008 (Asymmetric Dual-Model Planner-Executor Routing & Split-Brain Live Voice-to-Agent Governance)** — HM Shihabuddin Jashory: https://doi.org/10.5281/zenodo.24246882
-9. **VF-AI-LABOR-2026-009 (Automated CGNAT False-Positive Deactivations & Compensation Governance in AI Supply Chains)** — HM Shihabuddin Jashory & MD Rafiul Islam Shubho: https://doi.org/10.5281/zenodo.24535562
+9. **VF-AI-GOV-2026-009 (Automated CGNAT False-Positive Deactivations & AI Supply Chain Governance)** — HM Shihabuddin Jashory & MD Rafiul Islam Shubho: https://doi.org/10.5281/zenodo.24535562
 10. **Figshare v2 DataCite Evidence Archive (7 Primary Verification Files)** — https://doi.org/10.6084/m9.figshare.35059921.v2
 
 ## Independent Organization Registries & Directories
